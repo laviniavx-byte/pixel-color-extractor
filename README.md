@@ -1,4 +1,4 @@
 # pixel-color-extractor
-Conversor de imagens PNG em instruções hexadecimais para matrizes de LEDs Arduino.
+Converter for PNG images into hexadecimal instructions for Arduino LED matrices.
 
 pip install -r requirements.txt
